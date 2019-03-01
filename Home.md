@@ -4,7 +4,7 @@ The idea of drawing music has wondered artists for a long time. It would answer 
 ***
 
 # How To Install Open CV
-1. Download source files in [OpenCV](https://github.com/litehacker/maggytone/blob/master/opencv-4.0.1) folder and [install-opencv.sh](https://github.com/litehacker/maggytone/blob/master/install-opencv.sh) script. 
+1. Download updated source files of [OpenCV](https://opencv.org/releases.html), unzip and [install-opencv.sh](https://github.com/litehacker/maggytone/blob/master/install-opencv.sh) script. 
 1. By running script file you automatically install needed files for opencv. Run the following code:
 * `chmod +x install-opencv.sh`
 * `./install-opencv.sh`
