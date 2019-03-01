@@ -9,4 +9,5 @@ The idea of drawing music has wondered artists for a long time. It would answer 
 * `chmod +x install-opencv.sh`
 * `./install-opencv.sh`
 
-In case if you install different version of the library please update the first line of version inside the instalation script.
+In case if you install different version of the library please update the first line of version inside the instalation script.In order to compile with g++ you can you next command line: 
+g++ `pkg-config --cflags opencv` example.cpp `pkg-config --libs opencv`
