@@ -15,4 +15,5 @@ In case if you install different version of the library please update the first 
 ***
 
 ## Use Multi-threading (pole.cpp)
+As the name of the file says for itself, it draws pole coordinates of [heart curve](http://mathworld.wolfram.com/HeartCurve.html). Some variables of the function get updated by inputs from keyboard.
 In this file there are two threads working on `update_buffer()` and `draw()` functions. Those threads got named in main function, which join in the end. Buffer is a row of input which gets updated by `th_matrix_reader` thread and sets update flag. Another thread named `th_draw` is responsible for drawing independently whenever flag of updated buffer is `true`. As reading buffer is finished, flag gets set down by the thread. 
